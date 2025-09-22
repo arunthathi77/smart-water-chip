@@ -4,7 +4,9 @@
 
 
  REPOSITORY PATH :
- smart-water-chip/
+ [Repository Path](https://github.com/user-attachments/assets/2d31d4ae-330e-425a-8503-e28212eda317)
+
+smart-water-chip/
 │── src/
 │   ├── microwatt_core.vhdl
 │   ├── water_sensor_interface.vhdl
